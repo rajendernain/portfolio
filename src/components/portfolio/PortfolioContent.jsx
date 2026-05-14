@@ -22,7 +22,7 @@ export default  function PortfolioContent() {
             <ExperienceSection />
 			<EducationSection />
 			<ProjectSection />
-			<CertificationSection />
+			{/* <CertificationSection /> */}
 			<AchievementSection />
             {/*<ServiceSection />*/}
             {/*<BlogSection />*/}
