@@ -1,0 +1,22 @@
+allowBuilds:
+  '@scarf/scarf': true
+  '@tree-sitter-grammars/tree-sitter-yaml': true
+  core-js-pure: true
+  msw: true
+  sharp: true
+  tree-sitter: true
+  tree-sitter-json: true
+  unrs-resolver: true
+
+onlyBuiltDependencies:
+  - msw
+  - protobufjs
+  - sharp
+  - unrs-resolver
+
+overrides:
+  next@>=16.0.0-beta.0 <16.1.7: '>=16.1.7'
+  next@>=16.0.0-beta.0 <16.2.3: '>=16.2.3'
+  next@>=16.0.1 <16.1.7: '>=16.1.7'
+  nodemailer@<8.0.4: '>=8.0.4'
+  nodemailer@<=8.0.4: '>=8.0.5'
